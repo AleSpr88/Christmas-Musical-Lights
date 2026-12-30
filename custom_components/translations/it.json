@@ -1,0 +1,76 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connetti Luci Musicali Natalizie",
+        "description": "Inserisci l'indirizzo IP della centralina ESP32 e la parola chiave configurata.",
+        "data": {
+          "host": "Indirizzo IP (es. 192.168.1.12)",
+          "password": "Parola chiave Web"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossibile connettersi alla centralina. Verifica IP, rete Wi-Fi e password."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Modifica Connessione",
+        "data": {
+          "host": "Indirizzo IP",
+          "password": "Parola chiave Web"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Connessione fallita con i nuovi parametri."
+    }
+  },
+  "entity": {
+    "switch": {
+      "lights_on": { "name": "Accensione Luci" },
+      "playlist_enabled": { "name": "Abilita Playlist" },
+      "playing": { "name": "Riproduzione Musica" },
+      "wifi_led": { "name": "LED Stato Wi-Fi" }
+    },
+    "binary_sensor": {
+      "quiet_mode": { "name": "Silenzio Forzato Attivo" },
+      "dark_forced": { "name": "Buio Forzato Attivo" }
+    },
+    "number": {
+      "dimmer": { "name": "Luminosità (Dimmer)" },
+      "volume": { "name": "Volume Buzzer" }
+    },
+    "select": {
+      "effect_mode": {
+        "name": "Gioco Luci",
+        "state": {
+          "fixed": "1. Fisso",
+          "sequential_wave": "2. Onda Sequenziale",
+          "odd_even": "3. Alternato Pari/Dispari",
+          "breathing": "4. Respiro (Dissolvenza)",
+          "progressive_fill": "5. Riempimento progressivo"
+        }
+      },
+      "track": { "name": "Traccia Musicale" },
+      "idle_ch": {
+        "name": "Canale {ch} (Riposo)",
+        "state": {
+          "off": "Spento OFF",
+          "on": "Fisso ON",
+          "fx": "Gioco (FX)"
+        }
+      },
+      "play_ch": {
+        "name": "Canale {ch} (Play)",
+        "state": {
+          "off": "Spento OFF",
+          "on": "Fisso ON",
+          "rhythm": "A Ritmo"
+        }
+      }
+    }
+  }
+}

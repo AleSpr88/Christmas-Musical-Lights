@@ -1,0 +1,62 @@
+# --- Python & Home Assistant ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# --- Arduino IDE & ESP32 Build Artifacts ---
+*.bin
+*.elf
+*.map
+*.hex
+*.eep
+*.lss
+*.sym
+*.d
+*.o
+*.a
+build/
+.arduino/
+arduino.json
+
+# --- PlatformIO ---
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# --- Local Secrets & Config ---
+secrets.h
+arduino_secrets.h
+.env
+
+# --- Editors & IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
+desktop.ini

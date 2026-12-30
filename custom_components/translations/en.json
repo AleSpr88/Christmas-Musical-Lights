@@ -1,0 +1,76 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Christmas Musical Lights",
+        "description": "Enter the ESP32 controller IP address and the configured web password.",
+        "data": {
+          "host": "IP Address (e.g. 192.168.1.12)",
+          "password": "Web Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the controller. Check IP, Wi-Fi network, and password."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Edit Connection",
+        "data": {
+          "host": "IP Address",
+          "password": "Web Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Connection failed with the new settings."
+    }
+  },
+  "entity": {
+    "switch": {
+      "lights_on": { "name": "Lights Power" },
+      "playlist_enabled": { "name": "Enable Playlist" },
+      "playing": { "name": "Music Playback" },
+      "wifi_led": { "name": "Wi-Fi Status LED" }
+    },
+    "binary_sensor": {
+      "quiet_mode": { "name": "Forced Quiet Active" },
+      "dark_forced": { "name": "Forced Dark Active" }
+    },
+    "number": {
+      "dimmer": { "name": "Brightness (Dimmer)" },
+      "volume": { "name": "Buzzer Volume" }
+    },
+    "select": {
+      "effect_mode": {
+        "name": "Light Effect",
+        "state": {
+          "fixed": "1. Fixed",
+          "sequential_wave": "2. Sequential Wave",
+          "odd_even": "3. Odd/Even Alternating",
+          "breathing": "4. Breathing (Fade)",
+          "progressive_fill": "5. Progressive Fill"
+        }
+      },
+      "track": { "name": "Music Track" },
+      "idle_ch": {
+        "name": "Channel {ch} (Idle)",
+        "state": {
+          "off": "OFF",
+          "on": "Fixed ON",
+          "fx": "Effect (FX)"
+        }
+      },
+      "play_ch": {
+        "name": "Channel {ch} (Play)",
+        "state": {
+          "off": "OFF",
+          "on": "Fixed ON",
+          "rhythm": "To the Beat"
+        }
+      }
+    }
+  }
+}

@@ -1,7 +1,11 @@
-# 🎄 Christmas Musical Lights (Home Assistant Integration)
+<p align="center">
+  <img src="https://githubusercontent.com" alt="Logo" width="180">
+</p>
 
-[![hacs_badge](https://shields.io)](https://github.com)
-![Version](https://shields.io)
+# 🎄 Christmas Musical Lights
+
+![Release](https://shields.io)
+![HACS](https://shields.io)
 
 Home Assistant custom integration for the **Christmas Musical Lights** DIY ESP32 controller (6-channel PWM lights + chiptune holiday melodies). Supports both **English** and **Italian** interfaces.
 
